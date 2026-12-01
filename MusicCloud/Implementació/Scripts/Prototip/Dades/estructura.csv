@@ -1,0 +1,13 @@
+Nom;Ruta
+MusicCloud;DC=musiccloud,DC=local
+Usuaris;OU=MusicCloud,DC=musiccloud,DC=local
+Grups;OU=MusicCloud,DC=musiccloud,DC=local
+Equips;OU=MusicCloud,DC=musiccloud,DC=local
+Servidors;OU=MusicCloud,DC=musiccloud,DC=local
+Comptes_Servei;OU=MusicCloud,DC=musiccloud,DC=local
+Direccio;OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local
+Administracio;OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local
+SuportTecnic;OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local
+ProduccioMusical;OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local
+Informatica;OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local
+Externs;OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local
